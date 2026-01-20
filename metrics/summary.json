@@ -1,0 +1,11 @@
+{
+  "websites_with_case_study": 0,
+  "active_websites": 1,
+  "inactive_websites": 3,
+  "avg_content_length_by_section": {
+    "case_study": 0.0,
+    "footer": 0.0,
+    "homepage": 125.0,
+    "navbar": 0.0
+  }
+}
